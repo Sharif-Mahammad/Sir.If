@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Mahammad Hussain Sharif",
-  title: "Junior Undergraduate,DSA Enthusiast, Aditya University",
+  title: "Junior Undergraduate, DSA Enthusiast, Unstop Campus Champion, Aditya University",
   department: "Department of Computer Science and Engineering",
   email: "mohamaddshariffff@gmail.com",
   phone: "+91-6281590904",
@@ -20,15 +20,47 @@ export const skills = {
   fundamentals: ["Data Structures & Algorithms", "Object-Oriented Programming", "DBMS", "Computer Network"]
 };
 
-export const projects = []
+export const projects = [
+  {
+    id: 1,
+    title: "Wealth Is Health",
+    subtitle: "Financial Markets, Credit & Investment Intelligence Platform",
+    description:
+      "A four-tier, explainable decision-support platform powered by 6 ML models that synthesizes macro markets, fair credit underwriting (SHAP + EEOC Four-Fifths audit), equity/film investments, and cash-flow behavior into a 0–1000 Financial Health Score.",
+    highlights: [
+      "Tier 1: 4-state GMM market regime detection & quantile Gradient Boosting 5-day forecasts",
+      "Tier 2: Random Forest & Gradient Boosting credit models with SHAP explainability & EEOC fairness audits",
+      "Tier 3: Multi-factor equity ranking & film project ROI/risk forecaster",
+      "Tier 4: Composite 0–1000 Financial Health Score with linear waterfall attributions",
+      "Verified with 63/63 passing Pytest unit, integration, and fairness tests"
+    ],
+    techStack: [
+      "React.js",
+      "FastAPI",
+      "Streamlit",
+      "PostgreSQL (Supabase)",
+      "SQLAlchemy",
+      "Scikit-learn",
+      "SHAP",
+      "Docker Compose",
+      "Pytest"
+    ],
+    github: "https://github.com/Sharif-Mahammad/Wealth-Is-Health",
+    liveUrl: "https://wealth-is-health.onrender.com/signin",
+    demoCredentials: {
+      email: "hermoine@gmail.com",
+      password: "#Hermoine123"
+    }
+  }
+]
   
 
 export const achievements = [
   {
     id: 1,
-    title: "AP EAMCET 2024",
-    description: "Secured top 12% among 3Lakhs+ candidates",
-    icon: "trophy"
+    title: "Leadership & Real-World Exposure",
+    description: "Secured a Leadership & Real-World Exposure from Unstop Campus Champion 2025-present, a prestigious national-level competition",
+    icon: "Qualification"
   },
   {
     id: 2,
@@ -44,9 +76,9 @@ export const achievements = [
   },
   {
     id: 4,
-    title: "AI Mastermind Workshop",
-    description: "Completed intensive 15-hour program in LLMs, AI tools, and AI-driven product development (Outskill)",
-    icon: "brain"
+    title: "AP EAMCET 2024",
+    description: "Secured top 12% among 3Lakhs+ candidates",
+    icon: "trophy"
   }
 ];
 
@@ -55,7 +87,7 @@ export const education = [
     year: "2024 - Present",
     degree: "B.Tech",
     institute: "Aditya University, Andhra Pradesh",
-    score: "7.88/10 CGPA"
+    score: "7.74/10 CGPA"
   },
   {
     year: "2024",
